@@ -2,7 +2,7 @@
 # Multi-stage build shared by all Spring Boot services: docker build --build-arg MODULE=services/workflow-service .
 ARG MODULE
 
-FROM eclipse-temurin:24-jdk AS build
+FROM eclipse-temurin:25-jdk AS build
 ARG MODULE
 WORKDIR /src
 # 1) poms only, so dependency resolution is cached until a pom changes
